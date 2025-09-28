@@ -1,0 +1,2 @@
+- [ ] Ollama 활용하여 GPT-OSS 무료로 실행하는 방법 - https://apidog.com/kr/blog/run-gpt-oss-using-ollama-kr/
+- [ ] Qwen3: Think Deeper, Act Faster - https://qwenlm.github.io/blog/qwen3/
